@@ -150,6 +150,269 @@
       ],
       "ai_content": null,
       "review_status": "needs_review"
+    },
+    {
+      "website": "Railway Exam Hub",
+      "date": "2026-12-02",
+      "updated": "2026-12-02T08:24:44.654656+05:30",
+      "source": "PIB",
+      "articles": [
+        {
+          "title": "प्रधानमंत्री ने लोकसभा में ऐतिहासिक विधेयकों के पारित होने का स्वागत किया; कहा- 30-40 वर्षों से लंबित आकांक्षाओं की पूर्ति हुई",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344582",
+          "published": ""
+        },
+        {
+          "title": "भारत की राष्ट्रपति नागालैंड के किसामा में 27वें हॉर्नबिल महोत्सव के उद्घाटन समारोह में शामिल हुईं",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344558",
+          "published": ""
+        },
+        {
+          "title": "सीएआरआई झांसी में रसौषधियों पर राष्ट्रीय सम्मेलन शुरू, साथ ही सीसीआरएएस अभ्युदय दर्शन 2026 का आयोजन",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344548",
+          "published": ""
+        },
+        {
+          "title": "सीएक्यूएम की 144वीं प्रवर्तन कार्य बल बैठक में एनसीआर में अनुपालन स्थिति एवं प्रवर्तन कार्रवाइयों की समीक्षा हुई",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344538",
+          "published": ""
+        },
+        {
+          "title": "नमो घाट पर आयोजित रचनात्मक और साहित्यिक गतिविधियों में लगभग 300 विद्यार्थियों ने भाग लिया",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344578",
+          "published": ""
+        },
+        {
+          "title": "पुनर्विकसित ई-अनुदान पोर्टल https://eanudaan.dosje.gov.in/ पर एनजीओ के लिए अनुदान प्रक्रिया सरल बनाई गई, पारदर्शिता बढ़ाई गई और कामकाज करने में सुगमता लाई गई",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344549",
+          "published": ""
+        },
+        {
+          "title": "सामाजिक न्याय एवं अधिकारिता मंत्रालय ने युवा कार्यक्रम विभाग के सहयोग से एनएमबीए पोर्टल, एनएमबीए ऐप और माई भारत पोर्टल के माध्यम से ‘नशा मुक्त भारत क्विज़’ की शुरुआत की",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344554",
+          "published": ""
+        },
+        {
+          "title": "जनगणना 2027 के दूसरे चरण के अंतर्गत गोवा, पंजाब, उत्तर प्रदेश और उत्तराखंड के गैर-हिमाच्छादित वाले क्षेत्रों में जनसंख्या गणना का Field Operation शुरू",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344489",
+          "published": ""
+        },
+        {
+          "title": "वाराणसी में तमिल भाषा सीखने को बढ़ावा देने के लिए सीआईसीटी और काशी तमिल संगम के बीच समझौते पर हस्ताक्षर",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344511",
+          "published": ""
+        },
+        {
+          "title": "शिक्षा की आकांक्षाओं से लेकर बड़े अवसरों को हासिल करने तक",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344514",
+          "published": ""
+        },
+        {
+          "title": "पश्चिमी वायु कमान : कमांडरों का सम्मेलन – 2026",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344519",
+          "published": ""
+        },
+        {
+          "title": "धान की कटाई का 2026 का सीजन समाप्त; पंजाब, हरियाणा और दिल्ली-एनसीआर के अन्य हिस्सों में, 2021 की तुलना में धान के खेतों में आग की कुल घटनाओं में 90 प्रतिशत से अधिक की कमी",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344537",
+          "published": ""
+        },
+        {
+          "title": "काशी तमिल संगमम् के चौथे दिन तमिलनाडु से आए छात्र प्रतिनिधियों के पहले समूह ने अयोध्या स्थित श्री राम जन्मभूमि मंदिर के दर्शन किए",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344573",
+          "published": ""
+        },
+        {
+          "title": "राष्ट्रपति दिव्यांगजनों के सशक्तिकरण के लिए 2026 के राष्ट्रीय पुरस्कार प्रदान करेंगे",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344475",
+          "published": ""
+        },
+        {
+          "title": "रक्षा राज्य मंत्री ने एमआरएसएएम के रखरखाव, मरम्मत और ओवरहॉल व्यवस्था को सुदृढ़ करने के उद्देश्य से गुरुग्राम में रेजिलिएंस एंड इनोवेशन सेंटर का वर्चुअल उद्घाटन किया",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344509",
+          "published": ""
+        },
+        {
+          "title": "'विकसित भारत के लिए नशा मुक्त युवा' अभियान के 11वें सप्ताह के दौरान माय भारत-एनएसएस में 47,600 से अधिक लोगों ने हिस्सा लिया",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344452",
+          "published": ""
+        },
+        {
+          "title": "एनएलएमसी ने प्रयागराज में 11 आवासीय फ्लैटों और चेन्नई में एक आवासीय फ्लैट की ई-नीलामी के लिए सफलतापूर्वक बोली-पूर्व बैठकें आयोजित कीं; प्रयागराज के फ्लैटों का आरक्षित मूल्य 46.93 लाख रुपये से शुरू, जबकि चेन्नई के फ्लैट का आरक्षित मूल्य 1.687 करोड़ रुपये",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344461",
+          "published": ""
+        },
+        {
+          "title": "उच्च शिक्षा और व्यावसायिक सशक्तीकरण की ओर एक सफर",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344580",
+          "published": ""
+        },
+        {
+          "title": "उपराष्ट्रपति एवं राज्यसभा के सभापति श्री सी.पी. राधाकृष्णन ने राज्यसभा कक्ष में आज नवनिर्वाचित/पुनर्निर्वाचित सांसदों को शपथ दिलाई",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344422",
+          "published": ""
+        },
+        {
+          "title": "केन्द्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने आज लोक सभा में संविधान (132वां संशोधन) विधेयक, 2026 तथा परिसीमन (द्वितीय) विधेयक, 2026 पर हुई चर्चा में भाग लिया",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344321",
+          "published": ""
+        }
+      ],
+      "ai_content": {
+        "summary": [
+          "The Prime Minister welcomed the passage of historic bills in the Lok Sabha, fulfilling aspirations pending for 30-40 years.",
+          "The President of India attended the inauguration ceremony of the 27th Hornbill Festival at Kisama in Nagaland.",
+          "A national conference on herbal medicines started at CARI Jhansi, alongside the CCRAS Abhyudaya Darshan 2026.",
+          "The 144th Enforcement Task Force meeting of CAQM reviewed compliance status and enforcement actions in the NCR.",
+          "Around 300 students participated in creative and literary activities organized at Namo Ghat.",
+          "The revamped e-Grant portal (https://eanudaan.dosje.gov.in/) simplifies grant procedures, enhances transparency, and improves ease of doing business for NGOs.",
+          "The Ministry of Social Justice and Empowerment, in collaboration with the Department of Youth Affairs, launched the 'Nasha Mukt Bharat Quiz' via the NMBA portal, NMBA app, and My Bharat portal.",
+          "Field operations for population enumeration under the second phase of Census 2027 commenced in non-snow-bound areas of Goa, Punjab, Uttar Pradesh, and Uttarakhand.",
+          "An agreement was signed between CICT and Kashi Tamil Sangam to promote learning the Tamil language in Varanasi.",
+          "The paddy harvesting season of 2026 concluded, registering a decline of over 90 percent in total paddy stubble burning incidents in Punjab, Haryana, and other parts of Delhi-NCR compared to 2021.",
+          "The Minister of State for Defence virtually inaugurated the Resilience and Innovation Centre in Gurugram to strengthen the maintenance, repair, and overhaul framework of MRSAM.",
+          "Vice President and Chairman of the Rajya Sabha C.P. Radhakrishnan administered oaths to newly elected/re-elected MPs in the Rajya Sabha chamber."
+        ],
+        "questions": [
+          {
+            "question": "In which place was the 27th Hornbill Festival inaugurated, attended by the President of India?",
+            "options": [
+              "Kisama, Nagaland",
+              "Guwahati, Assam",
+              "Shillong, Meghalaya",
+              "Imphal, Manipur"
+            ],
+            "answer": "Kisama, Nagaland",
+            "explanation": "The President of India attended the inauguration ceremony of the 27th Hornbill Festival at Kisama in Nagaland.",
+            "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344558"
+          },
+          {
+            "question": "Where was the national conference on herbal medicines inaugurated along with CCRAS Abhyudaya Darshan 2026?",
+            "options": [
+              "CARI Jhansi",
+              "CCRAS New Delhi",
+              "Ayush Bhavan Lucknow",
+              "National Institute of Ayurveda Jaipur"
+            ],
+            "answer": "CARI Jhansi",
+            "explanation": "A national conference on herbal medicines started at CARI Jhansi, alongside the CCRAS Abhyudaya Darshan 2026.",
+            "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344548"
+          },
+          {
+            "question": "What is the URL of the revamped e-Grant portal launched for NGOs to simplify the grant process?",
+            "options": [
+              "https://eanudaan.dosje.gov.in/",
+              "https://ngogrants.gov.in/",
+              "https://eway.dosje.gov.in/",
+              "https://egrants.gov.in/"
+            ],
+            "answer": "https://eanudaan.dosje.gov.in/",
+            "explanation": "The revamped e-Grant portal https://eanudaan.dosje.gov.in/ was launched to simplify grant procedures for NGOs.",
+            "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344549"
+          },
+          {
+            "question": "Which portals and apps were used to launch the 'Nasha Mukt Bharat Quiz' by the Ministry of Social Justice and Empowerment?",
+            "options": [
+              "NMBA portal, NMBA app, and My Bharat portal",
+              "Incredible India portal and app",
+              "Digital India and MyGov portal",
+              "National Scholarship Portal"
+            ],
+            "answer": "NMBA portal, NMBA app, and My Bharat portal",
+            "explanation": "The quiz was launched via the NMBA portal, NMBA app, and My Bharat portal in collaboration with the Department of Youth Affairs.",
+            "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344554"
+          },
+          {
+            "question": "Population enumeration field operations for Census 2027 second phase began in non-snow-bound areas of which states?",
+            "options": [
+              "Goa, Punjab, Uttar Pradesh, and Uttarakhand",
+              "Kerala, Tamil Nadu, Karnataka, and Andhra Pradesh",
+              "Bihar, West Bengal, Odisha, and Jharkhand",
+              "Rajasthan, Gujarat, Madhya Pradesh, and Chhattisgarh"
+            ],
+            "answer": "Goa, Punjab, Uttar Pradesh, and Uttarakhand",
+            "explanation": "Field operations for Census 2027 second phase started in non-snow-bound areas of Goa, Punjab, Uttar Pradesh, and Uttarakhand.",
+            "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344489"
+          },
+          {
+            "question": "Which organizations signed an agreement in Varanasi to promote learning the Tamil language?",
+            "options": [
+              "CICT and Kashi Tamil Sangam",
+              "IIT Madras and Banaras Hindu University",
+              "Central Hindi Directorate and CICT",
+              "Tamil Nadu Central University and Varanasi Sanskrit University"
+            ],
+            "answer": "CICT and Kashi Tamil Sangam",
+            "explanation": "An agreement was signed between CICT and Kashi Tamil Sangam in Varanasi to promote learning the Tamil language.",
+            "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344511"
+          },
+          {
+            "question": "By what percentage did paddy stubble burning incidents decrease in Punjab, Haryana, and Delhi-NCR during the 2026 season compared to 2021?",
+            "options": [
+              "More than 90 percent",
+              "More than 50 percent",
+              "More than 75 percent",
+              "More than 80 percent"
+            ],
+            "answer": "More than 90 percent",
+            "explanation": "The 2026 paddy harvesting season concluded registering a decline of over 90 percent in total paddy stubble burning incidents compared to 2021.",
+            "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344537"
+          },
+          {
+            "question": "Where was the Resilience and Innovation Centre virtually inaugurated to strengthen the maintenance and overhaul framework of MRSAM?",
+            "options": [
+              "Gurugram",
+              "Bengaluru",
+              "New Delhi",
+              "Hyderabad"
+            ],
+            "answer": "Gurugram",
+            "explanation": "The Minister of State for Defence virtually inaugurated the Resilience and Innovation Centre in Gurugram to strengthen the maintenance, repair, and overhaul framework of MRSAM.",
+            "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344509"
+          }
+        ]
+      },
+      "review_status": "needs_review"
     }
   ]
 }
