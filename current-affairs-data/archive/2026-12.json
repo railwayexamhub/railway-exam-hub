@@ -940,6 +940,286 @@
         ]
       },
       "review_status": "needs_review"
+    },
+    {
+      "website": "Railway Exam Hub",
+      "date": "2026-12-06",
+      "updated": "2026-12-06T13:30:21.328623+05:30",
+      "source": "PIB",
+      "articles": [
+        {
+          "title": "प्रधानमंत्री श्री नरेन्द्र मोदी ने अपनी यात्रा से पहले तिरुप्परनकुंद्रम पर एक जानकारीपूर्ण लेख साझा किया; दिव्य अनुभव को लेकर उत्सुकता जताई",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346174",
+          "published": ""
+        },
+        {
+          "title": "राष्ट्रपति, उपराष्ट्रपति एवं लोक सभा अध्यक्ष ने बाबासाहेब डॉ. बी. आर. अम्बेडकर के 71वें महापरिनिर्वाण दिवस पर पुष्पांजलि अर्पित की।",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346155",
+          "published": ""
+        },
+        {
+          "title": "प्रधानमंत्री श्री नरेन्द्र मोदी ने भारत रत्न बाबा साहेब डॉ. भीमराव अंबेडकर को उनके महापरिनिर्वाण दिवस पर श्रद्धांजलि अर्पित की",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346175",
+          "published": ""
+        },
+        {
+          "title": "जन शिक्षण संस्थान",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346151",
+          "published": ""
+        },
+        {
+          "title": "पेट्रोलियम एवं प्राकृतिक गैस मंत्रालय ने लगभग 50 करोड़ लोगों को गरीबी से बाहर निकालने की भारत की ऐतिहासिक प्रगति और महिला सशक्तीकरण में हाल की उपलब्धियों का जश्न मनाया",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346132",
+          "published": ""
+        },
+        {
+          "title": "काशी तमिल संगमम 5.0 का आठवां दिन: कृषि और संबद्ध क्षेत्रों का प्रतिनिधित्व करने वाले तमिलनाडु के प्रतिनिधियों के चौथे दल ने वाराणसी के कई सांस्कृतिक स्थलों का दौरा किया",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346141",
+          "published": ""
+        },
+        {
+          "title": "केन्द्रीय राज्यमंत्री श्रीमती रक्षा खडसे ने कोहिमा में आयोजित हॉर्नबिल ग्रैंड स्लैम पिकलबॉल चैंपियनशिप के दौरान उभरते खेलों को बढ़ावा देने के महत्व को रेखांकित किया",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346122",
+          "published": ""
+        },
+        {
+          "title": "काशी तमिल संगमम 5.0 का 8वां दिन: राष्ट्रीय पुस्तक न्यास ने नमो घाट पर 325 से अधिक विद्यार्थियों के लिए शैक्षिक और रचनात्मक गतिविधियों का आयोजन किया",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346074",
+          "published": ""
+        },
+        {
+          "title": "वैश्विक शांति तभी संभव है, जब प्रत्येक व्यक्ति के विचारों और आचरण में परिवर्तन आए: लोक सभा अध्यक्ष",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346049",
+          "published": ""
+        },
+        {
+          "title": "किम्बर्ली प्रक्रिया पूर्ण सत्र ने सचिवालय को सुदृढ़ करने और नेतृत्व की निरंतरता सुनिश्चित करने के लिए चार प्रशासनिक निर्णय अपनाए",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346060",
+          "published": ""
+        },
+        {
+          "title": "प्रधानमंत्री ने हनुक्का के अवसर पर इजराइल के लोगों और दुनिया भर के यहूदी समुदाय को शुभकामनाएं दीं",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346054",
+          "published": ""
+        },
+        {
+          "title": "​मिट्टी बचेगी तो देश बचेगा: केंद्रीय मंत्री श्री शिवराज सिंह चौहान ने विदिशा से लॉन्च किया 1 लाख 'मृदा स्वास्थ्य उद्यमी' तैयार करने का महाअभियान",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346044",
+          "published": ""
+        },
+        {
+          "title": "हिमांक परियोजना ने लेह में अपना 42वां स्थापना दिवस मनाया",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346055",
+          "published": ""
+        },
+        {
+          "title": "अप्रैल-नवंबर 2026 में इस्पात के उत्पादन और मांग में वृद्धि",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346027",
+          "published": ""
+        },
+        {
+          "title": "डॉ. जितेंद्र सिंह ने भारत भर के संस्थानों में पहले से स्थापित 23 स्नातक 'क्वांटम' शिक्षण प्रयोगशालाओं के अतिरिक्त 23 और प्रयोगशालाओं का शुभारंभ किया",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346038",
+          "published": ""
+        },
+        {
+          "title": "आईआईटी रोपड़ में 6–7 दिसंबर, 2026 को आयोजित होगा तीसरा राष्ट्रीय कल्याण सम्मेलन (नेशनल वेलबीइंग कॉन्क्लेव)",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346035",
+          "published": ""
+        },
+        {
+          "title": "राष्ट्रीय आयुर्वेद संस्थान जयपुर को केरल के अष्टावैद्यन पुलमंथोल मूस्स परिवार से आयुर्वेद की 79 दुर्लभ पांडुलिपियां प्राप्त हुई",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346042",
+          "published": ""
+        },
+        {
+          "title": "प्रधानमंत्री श्री नरेन्द्र मोदी ने गुजरात के कच्छ में वेल्सपन की होम टेक्सटाइल इकाई के उद्घाटन के अवसर पर जनसभा को संबोधित किया",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346062",
+          "published": ""
+        },
+        {
+          "title": "उपराष्ट्रपति ने पंजाब विश्वविद्यालय के 74वें वार्षिक दीक्षांत समारोह में भाग लिया; स्नातकों से 'विकसित भारत' में योगदान देने का आह्वान किया",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345989",
+          "published": ""
+        },
+        {
+          "title": "श्रम एवं रोजगार मंत्रालय भारत के 50 करोड़ नागरिकों को गरीबी से उबरने के ऐतिहासिक लक्ष्य में प्रमुख हितधारकों के योगदान का उत्सव मनाएगा",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346007",
+          "published": ""
+        }
+      ],
+      "ai_content": {
+        "summary": [
+          "Prime Minister Narendra Modi shared an informative article and expressed excitement regarding his upcoming visit to Thirupparamankundram.",
+          "The President, Vice President, and Lok Sabha Speaker paid floral tributes on the 71st Mahaparinirvan Diwas of Babasaheb Dr. B. R. Ambedkar.",
+          "Union Minister Shivraj Singh Chauhan launched a mega campaign from Vidisha to create 1 lakh 'Soil Health Entrepreneurs' with the slogan 'Save Soil, Save Country'.",
+          "Dr. Jitendra Singh launched 23 additional undergraduate 'Quantum' teaching laboratories in institutions across India, adding to the 23 already established.",
+          "The National Institute of Ayurveda, Jaipur received 79 rare Ayurveda manuscripts from the Ashtavaidyan Pulamanthol Mooss family of Kerala."
+        ],
+        "questions": [
+          {
+            "question": "Which prominent leader shared an informative article regarding Thirupparamankundram before their visit?",
+            "options": [
+              "Prime Minister Narendra Modi",
+              "Union Minister Shivraj Singh Chauhan",
+              "Lok Sabha Speaker",
+              "Vice President of India"
+            ],
+            "answer": "Prime Minister Narendra Modi",
+            "explanation": "Prime Minister Narendra Modi shared an informative article on Thirupparamankundram and expressed curiosity and excitement about the divine experience ahead of his visit.",
+            "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346174"
+          },
+          {
+            "question": "The 71st Mahaparinirvan Diwas observed with floral tributes by the President, Vice President, and Lok Sabha Speaker is associated with whom?",
+            "options": [
+              "Mahatma Gandhi",
+              "Babasaheb Dr. B. R. Ambedkar",
+              "Sardar Vallabhbhai Patel",
+              "Subhas Chandra Bose"
+            ],
+            "answer": "Babasaheb Dr. B. R. Ambedkar",
+            "explanation": "The President, Vice President, and Lok Sabha Speaker paid floral tributes on the 71st Mahaparinirvan Diwas of Babasaheb Dr. B. R. Ambedkar.",
+            "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346155"
+          },
+          {
+            "question": "Union Minister Shivraj Singh Chauhan launched a mega campaign from Vidisha to create how many 'Soil Health Entrepreneurs'?",
+            "options": [
+              "50,000",
+              "1 lakh",
+              "2 lakhs",
+              "5 lakhs"
+            ],
+            "answer": "1 lakh",
+            "explanation": "Union Minister Shri Shivraj Singh Chauhan launched a mega campaign from Vidisha to create 1 lakh 'Soil Health Entrepreneurs' under the motto 'Save Soil, Save Country'.",
+            "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346044"
+          },
+          {
+            "question": "Dr. Jitendra Singh launched how many additional undergraduate 'Quantum' teaching laboratories across Indian institutions?",
+            "options": [
+              "10",
+              "15",
+              "23",
+              "50"
+            ],
+            "answer": "23",
+            "explanation": "Dr. Jitendra Singh launched 23 additional undergraduate 'Quantum' teaching laboratories in addition to the 23 already established across institutions in India.",
+            "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346038"
+          },
+          {
+            "question": "Which institution received 79 rare Ayurveda manuscripts from the Ashtavaidyan Pulamanthol Mooss family of Kerala?",
+            "options": [
+              "National Institute of Ayurveda, Jaipur",
+              "All India Institute of Ayurveda, New Delhi",
+              "Banaras Hindu University",
+              "IIT Roorkee"
+            ],
+            "answer": "National Institute of Ayurveda, Jaipur",
+            "explanation": "The National Institute of Ayurveda, Jaipur received 79 rare manuscripts of Ayurveda from the Ashtavaidyan Pulamanthol Mooss family of Kerala.",
+            "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346042"
+          },
+          {
+            "question": "Union Minister of State Smt. Raksha Khadse highlighted the importance of promoting emerging sports during the Hornbill Grand Slam Pickleball Championship held in which city?",
+            "options": [
+              "Kohima",
+              "Shillong",
+              "Guwahati",
+              "Imphal"
+            ],
+            "answer": "Kohima",
+            "explanation": "Union Minister of State Smt. Raksha Khadse underlined the importance of promoting emerging sports during the Hornbill Grand Slam Pickleball Championship held in Kohima.",
+            "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346122"
+          },
+          {
+            "question": "Where was the 3rd National Wellbeing Conclave scheduled to be held on December 6-7, 2026?",
+            "options": [
+              "IIT Delhi",
+              "IIT Ropar",
+              "IIT Bombay",
+              "IIT Madras"
+            ],
+            "answer": "IIT Ropar",
+            "explanation": "The 3emetery National Wellbeing Conclave was scheduled to be held at IIT Ropar on December 6–7, 2026.",
+            "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346035"
+          },
+          {
+            "question": "Project Himank celebrated its 42nd Raising Day in which location?",
+            "options": [
+              "Leh",
+              "Srinagar",
+              "Jammu",
+              "Gangtok"
+            ],
+            "answer": "Leh",
+            "explanation": "Project Himank celebrated its 42nd Raising Day in Leh.",
+            "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346055"
+          },
+          {
+            "question": "Prime Minister Narendra Modi greeted the people of Israel and the Jewish community worldwide on the occasion of which festival?",
+            "options": [
+              "Yom Kippur",
+              "Hanukkah",
+              "Rosh Hashanah",
+              "Passover"
+            ],
+            "answer": "Hanukkah",
+            "explanation": "Prime Minister extended his greetings to the people of Israel and the global Jewish community on the occasion of Hanukkah.",
+            "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346054"
+          },
+          {
+            "question": "Prime Minister Narendra Modi addressed a public meeting on the occasion of the inauguration of Welspun's home textile unit in which district of Gujarat?",
+            "options": [
+              "Kutch",
+              "Surat",
+              "Ahmedabad",
+              "Rajkot"
+            ],
+            "answer": "Kutch",
+            "explanation": "Prime Minister Narendra Modi addressed a public meeting during the inauguration of Welspun's home textile unit in Kutch, Gujarat.",
+            "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346062"
+          }
+        ]
+      },
+      "review_status": "needs_review"
     }
   ]
 }
