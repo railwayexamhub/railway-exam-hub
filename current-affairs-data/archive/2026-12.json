@@ -3001,9 +3001,121 @@
     {
       "website": "Railway Exam Hub",
       "date": "2026-12-16",
-      "updated": "2026-12-16T01:17:11.377783+05:30",
+      "updated": "2026-12-16T17:23:46.041610+05:30",
       "source": "PIB",
       "articles": [
+        {
+          "title": "50 करोड़ लोग गरीबी रेखा से ऊपर उठे, अत्यधिक गरीबी घटकर मात्र 2.6% रह गई; दिल्ली में कार्यशाला में कृषि एवं किसान कल्याण और ग्रामीण विकास मंत्रालयों के चारों विभागों ने रखे ऐतिहासिक आंकड़े",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350400",
+          "published": ""
+        },
+        {
+          "title": "उपराष्ट्रपति 17 दिसंबर को उत्तराखंड का दौरा करेंगे",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350355",
+          "published": ""
+        },
+        {
+          "title": "सामाजिक न्याय एवं अधिकारिता मंत्रालय ने भिक्षावृत्ति में संलग्न व्यक्तियों के पुनर्वास को सुदृढ़ बनाने के लिए कर्नाटक में स्माइल योजना के कार्यान्वयन की समीक्षा की",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350359",
+          "published": ""
+        },
+        {
+          "title": "केंद्रीय पर्यावरण मंत्री ने दिल्ली-एनसीआर में वायु प्रदूषण कम करने के उपायों की समीक्षा की; मापनीय मासिक लक्ष्य निर्धारित करने, स्पष्ट जवाबदेही तय करने तथा शहरी और ग्रामीण क्षेत्रों में लक्षित उपायों पर दिया जोर",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350387",
+          "published": ""
+        },
+        {
+          "title": "हिमालयी ग्लेशियर से गंगा तक: राष्ट्रीय स्वच्छ गंगा मिशन ने दीर्घकालिक नदी संरक्षण के लिए वैज्ञानिक निगरानी को गति दी",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350363",
+          "published": ""
+        },
+        {
+          "title": "गोबरधन योजना के तहत 5,000 करोड़ रुपये का निवेश संभावित",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350323",
+          "published": ""
+        },
+        {
+          "title": "विधि एवं न्याय मंत्रालय का न्याय विभाग राजस्थान के जोधपुर स्थित राष्ट्रीय विधि विश्वविद्यालय (एनएलयू) में दिशा 2.0 के अंतर्गत क्षेत्रीय कार्यशाला आयोजित करेगा",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350285",
+          "published": ""
+        },
+        {
+          "title": "रक्षा मंत्री और उत्तर प्रदेश के मुख्यमंत्री ने लखनऊ में नवनियुक्त 41,424 होमगार्ड स्वयंसेवकों को नियुक्ति पत्र वितरित किए",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350370",
+          "published": ""
+        },
+        {
+          "title": "केंद्रीय शिक्षा राज्य मंत्री श्री जयंत चौधरी ने केवीएस के तीन महत्वपूर्ण प्रकाशनों का विमोचन किया",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350265",
+          "published": ""
+        },
+        {
+          "title": "जल शक्ति मंत्रालय ने जल संचय जन भागीदारी: कैच द रेन (जेएसजेबी:सीटीआर) – 2026 पर नागरिक प्रतिक्रिया लेना शुरू किया",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350221",
+          "published": ""
+        },
+        {
+          "title": "व्यावसायिक शिक्षा एवं प्रशिक्षण में सहयोग को सुदृढ़ करने के लिए एनसीवीईटी और कॉलेजेज एंड इंस्टीट्यूट्स कनाडा (सीआईसीएएन) ने आशय पत्र पर हस्ताक्षर किए",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350252",
+          "published": ""
+        },
+        {
+          "title": "विजय दिवस: राष्ट्र ने वर्ष 1971 के युद्ध में भारत की विजय के वीर सपूतों को श्रद्धांजलि दी",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350250",
+          "published": ""
+        },
+        {
+          "title": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय–एसटीपीआई के देहरादून स्थित इग्‍नाइट केंद्र में इंडस्ट्री 4.0 स्टार्टअप्स को मिलेंगी आधुनिक विकास सुविधाएं और तकनीकी प्रयोगशालाएं",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350294",
+          "published": ""
+        },
+        {
+          "title": "वीबी–जी राम जी अधिनियम 125 दिन के वेतन-आधारित रोजगार की गारंटी के साथ",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350392",
+          "published": ""
+        },
+        {
+          "title": "प्रधानमंत्री ने विजय दिवस पर 1971 युद्ध के वीर सैनिकों को श्रद्धांजलि अर्पित की",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350262",
+          "published": ""
+        },
+        {
+          "title": "प्रधानमंत्री श्री नरेन्द्र मोदी ने मियामी में जी-20 नेताओं के शिखर सम्मेलन के दूसरे दिन पूर्ण सत्रों में भाग लिया",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350148",
+          "published": ""
+        },
         {
           "title": "G20 समिट के दौरान प्रधानमंत्री की टिप्पणी: Session 2 “Energy Abundance\"",
           "description": "",
@@ -3012,136 +3124,24 @@
           "published": ""
         },
         {
-          "title": "भारतीय रेलवे ने यात्रियों की सुविधा के लिए प्रमुख मार्गों पर 22 विशेष ट्रेन ट्रिप्स की व्यवस्था की",
+          "title": "वायु गुणवत्ता प्रबंधन आयोग (सीएक्यूएम) ने वायु प्रदूषण को कम करने के लिए फरीदाबाद, पलवल और नूंह के नगर निगमों और शहरी स्थानीय निकायों (यूएलबी) को और अधिक जवाबदेही के साथ काम करने को कहा है",
           "description": "",
           "source": "PIB",
-          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350097",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350142",
           "published": ""
         },
         {
-          "title": "पर्यटन मंत्रालय ने चीन के हाइकोउ में आयोजित चीन इंटरनेशनल ट्रैवल मार्ट (सीआईटीएम) 2026 में हिस्सा लिया",
+          "title": "संयुक्त वक्तव्य : नेताओं के स्तर पर एसीआईटीआई त्रिपक्षीय बैठक",
           "description": "",
           "source": "PIB",
-          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350060",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350140",
           "published": ""
         },
         {
-          "title": "360वें प्रकाश पर्व के लिए भारतीय रेल की विशेष तैयारी",
+          "title": "भारत ने मियामी में पहली एसीआईटीआई लीडर्स समिट की मेजबानी की",
           "description": "",
           "source": "PIB",
-          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350002",
-          "published": ""
-        },
-        {
-          "title": "भारत की राष्ट्रपति 16 से 24 दिसंबर, 2026 तक तमिलनाडु, पुडुचेरी और तेलंगाना का दौरा करेंगी",
-          "description": "",
-          "source": "PIB",
-          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349986",
-          "published": ""
-        },
-        {
-          "title": "केंद्रीय मंत्री श्री सी. आर. पाटिल ने लगभग 50 करोड़ नागरिकों को गरीबी से बाहर निकालने की भारत की ऐतिहासिक उपलब्धि का उत्सव मनाया और इसमें जल व स्वच्छता की भूमिका को रेखांकित किया",
-          "description": "",
-          "source": "PIB",
-          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350049",
-          "published": ""
-        },
-        {
-          "title": "सीसीआई ने नोवो होल्डिंग्स ए/एस और अगस्त्य कैपिटल इंडिया ग्रोथ फंड द्वारा ट्रॉपिकल एग्रो सिस्टम इंडिया (प्राइवेट) लिमिटेड और जेयू एग्री साइंसेज प्राइवेट लिमिटेड की कुछ शेयरधारिता के अधिग्रहण और अन्य संबंधित लेनदेन को स्वीकृति दी",
-          "description": "",
-          "source": "PIB",
-          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350005",
-          "published": ""
-        },
-        {
-          "title": "सीसीआई ने एनबी होल्डिंग्स कॉर्पोरेशन द्वारा जियो क्रेडिट लिमिटेड में 49.90% तक शेयरधारिता के अधिग्रहण को प्रतिभूतियों की सदस्यता के माध्यम से स्वीकृति दी",
-          "description": "",
-          "source": "PIB",
-          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350017",
-          "published": ""
-        },
-        {
-          "title": "भारतीय डाक एवं दूरसंचार लेखा और वित्त सेवा (आईपी एंड टीएएफएस) ने 52वां स्थापना दिवस ‘संचार लेखा दिवस 2026’ के रूप में मनाया",
-          "description": "",
-          "source": "PIB",
-          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350016",
-          "published": ""
-        },
-        {
-          "title": "केंद्रीय मंत्री श्री नितिन गडकरी ने कहा: प्रौद्योगिकी आधारित मोबिलिटी से रोजगार और स्वरोजगार के नए अवसर खुल रहे हैं",
-          "description": "",
-          "source": "PIB",
-          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350036",
-          "published": ""
-        },
-        {
-          "title": "पूर्वोत्तर क्षेत्र विकास मंत्रालय (डोनर) गरीबी से लगभग 50 करोड़ लोगों को बाहर निकालने की भारत की ऐतिहासिक उपलब्धि का उत्सव मनाएगा",
-          "description": "",
-          "source": "PIB",
-          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350003",
-          "published": ""
-        },
-        {
-          "title": "अमेरिका भारत की जेनेरिक दवाओं और फार्मास्यूटिकल सामग्रियों को टैरिफ-मुक्त पहुँच की सुविधा जारी रखेगा",
-          "description": "",
-          "source": "PIB",
-          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350020",
-          "published": ""
-        },
-        {
-          "title": "केंद्रीय मंत्री डॉ. मनसुख मांडविया ने हर जिले और शिक्षण संस्थान तक 'माई भारत' और राष्ट्रीय स्वयं सेवा योजना (एनएसएस) की पहुंच को मजबूत करने का आह्वान किया",
-          "description": "",
-          "source": "PIB",
-          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350015",
-          "published": ""
-        },
-        {
-          "title": "प्रधानमंत्री श्री नरेंद्र मोदी के नेतृत्व में राष्ट्रहित और किसान हित सर्वोपरि, डील में किसान हित सुरक्षित एवं संरक्षित- श्री शिवराज सिंह चौहान",
-          "description": "",
-          "source": "PIB",
-          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349939",
-          "published": ""
-        },
-        {
-          "title": "युवा भारत को डाक सेवाओं की दुनिया से जोड़ने के डाक विभाग ने 'एक दिन के लिए डाकिया' पहल शुरू की",
-          "description": "",
-          "source": "PIB",
-          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350006",
-          "published": ""
-        },
-        {
-          "title": "भारत सरकार और एडीबी ने कर्नाटक में ग्रामीण सड़कों में सुधार और त्रिपुरा में किफायती स्वच्छ बिजली उपलब्ध कराने के लिए 51.683 करोड़ डॉलर के ऋण समझौतों पर हस्ताक्षर किए",
-          "description": "",
-          "source": "PIB",
-          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349994",
-          "published": ""
-        },
-        {
-          "title": "पांच केंद्र शासित प्रदेशों में आरडीएसएस और पीएम सूर्य घर मुफ्त बिजली योजना की प्रगति की समीक्षा की गई",
-          "description": "",
-          "source": "PIB",
-          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350007",
-          "published": ""
-        },
-        {
-          "title": "केंद्रीय कृषि मंत्री श्री शिवराज सिंह चौहान से मिले जम्मू-कश्मीर के कृषि मंत्री; बागवानी क्षेत्र के विकास से जुड़े मुद्दों पर हुई चर्चा",
-          "description": "",
-          "source": "PIB",
-          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349923",
-          "published": ""
-        },
-        {
-          "title": "मदिरा की लत से सम्मानजनक आजीविका तक",
-          "description": "",
-          "source": "PIB",
-          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349945",
-          "published": ""
-        },
-        {
-          "title": "रक्षा मंत्री रक्षा संपदा संगठन के शताब्दी समारोह में शामिल होंगे",
-          "description": "",
-          "source": "PIB",
-          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349965",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350141",
           "published": ""
         }
       ],
