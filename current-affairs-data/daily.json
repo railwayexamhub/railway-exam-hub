@@ -1,150 +1,258 @@
 {
   "website": "Railway Exam Hub",
-  "date": "2026-12-16",
-  "updated": "2026-12-16T17:23:46.041610+05:30",
+  "date": "2026-12-17",
+  "updated": "2026-12-17T11:55:28.156010+05:30",
   "source": "PIB",
   "articles": [
     {
-      "title": "50 करोड़ लोग गरीबी रेखा से ऊपर उठे, अत्यधिक गरीबी घटकर मात्र 2.6% रह गई; दिल्ली में कार्यशाला में कृषि एवं किसान कल्याण और ग्रामीण विकास मंत्रालयों के चारों विभागों ने रखे ऐतिहासिक आंकड़े",
+      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी की ब्रुसेल्स (यूरोपीय संघ) दौरे के परिणामों की सूची",
       "description": "",
       "source": "PIB",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350400",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350750",
       "published": ""
     },
     {
-      "title": "उपराष्ट्रपति 17 दिसंबर को उत्तराखंड का दौरा करेंगे",
+      "title": "भारत-यूरोपीय संघ नेताओं की बैठक के बाद संयुक्त प्रेस विज्ञप्ति",
       "description": "",
       "source": "PIB",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350355",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350767",
       "published": ""
     },
     {
-      "title": "सामाजिक न्याय एवं अधिकारिता मंत्रालय ने भिक्षावृत्ति में संलग्न व्यक्तियों के पुनर्वास को सुदृढ़ बनाने के लिए कर्नाटक में स्माइल योजना के कार्यान्वयन की समीक्षा की",
+      "title": "प्रधानमंत्री ने यूरोपीय संसद की अध्यक्ष से मुलाकात की",
       "description": "",
       "source": "PIB",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350359",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350730",
       "published": ""
     },
     {
-      "title": "केंद्रीय पर्यावरण मंत्री ने दिल्ली-एनसीआर में वायु प्रदूषण कम करने के उपायों की समीक्षा की; मापनीय मासिक लक्ष्य निर्धारित करने, स्पष्ट जवाबदेही तय करने तथा शहरी और ग्रामीण क्षेत्रों में लक्षित उपायों पर दिया जोर",
+      "title": "प्रधानमंत्री ने पश्चिम बंगाल के आसनसोल में हुई दुर्घटना में लोगों की मृत्यु पर शोक व्यक्त किया",
       "description": "",
       "source": "PIB",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350387",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350743",
       "published": ""
     },
     {
-      "title": "हिमालयी ग्लेशियर से गंगा तक: राष्ट्रीय स्वच्छ गंगा मिशन ने दीर्घकालिक नदी संरक्षण के लिए वैज्ञानिक निगरानी को गति दी",
+      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी और यूरोपीय आयोग की अध्यक्ष महामहिम उर्सुला वॉन डेर लेयेन ब्रसेल्स में भारत-यूरोपीय संघ व्यापार गोलमेज सम्मेलन में शामिल हुए",
       "description": "",
       "source": "PIB",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350363",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350742",
       "published": ""
     },
     {
-      "title": "गोबरधन योजना के तहत 5,000 करोड़ रुपये का निवेश संभावित",
+      "title": "पूर्वोत्तर क्षेत्र विकास मंत्रालय ने लगभग 50 करोड़ नागरिकों को गरीबी से बाहर निकालने की भारत की ऐतिहासिक उपलब्धि का उत्सव मनाया",
       "description": "",
       "source": "PIB",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350323",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350744",
       "published": ""
     },
     {
-      "title": "विधि एवं न्याय मंत्रालय का न्याय विभाग राजस्थान के जोधपुर स्थित राष्ट्रीय विधि विश्वविद्यालय (एनएलयू) में दिशा 2.0 के अंतर्गत क्षेत्रीय कार्यशाला आयोजित करेगा",
+      "title": "सीएसआईआर-सीआरआरआई को ईकोफिक्स (ECOFIX) के लिए राष्ट्रीय परियोजना उत्कृष्टता पुरस्कार 2026 मिला: इस्पात उद्योग के कचरे को देशभर में सड़क मरम्मत के समाधान में बदलने की पहल",
       "description": "",
       "source": "PIB",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350285",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350741",
       "published": ""
     },
     {
-      "title": "रक्षा मंत्री और उत्तर प्रदेश के मुख्यमंत्री ने लखनऊ में नवनियुक्त 41,424 होमगार्ड स्वयंसेवकों को नियुक्ति पत्र वितरित किए",
+      "title": "मजबूत लोकतांत्रिक संस्थाएँ, स्थिर नीतियाँ और निरंतर संवाद भारत की निवेश क्षमता को सुदृढ़ करते हैं: लोक सभा अध्यक्ष",
       "description": "",
       "source": "PIB",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350370",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350704",
       "published": ""
     },
     {
-      "title": "केंद्रीय शिक्षा राज्य मंत्री श्री जयंत चौधरी ने केवीएस के तीन महत्वपूर्ण प्रकाशनों का विमोचन किया",
+      "title": "खाद्य प्रसंस्करण उद्योग मंत्रालय ने 50 करोड़ लोगों को गरीबी से बाहर निकालने की भारत की ऐतिहासिक उपलब्धि का जश्न मनाया",
       "description": "",
       "source": "PIB",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350265",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350768",
       "published": ""
     },
     {
-      "title": "जल शक्ति मंत्रालय ने जल संचय जन भागीदारी: कैच द रेन (जेएसजेबी:सीटीआर) – 2026 पर नागरिक प्रतिक्रिया लेना शुरू किया",
+      "title": "यूरोपीय परिषद के प्रेसीडेंट और यूरोपीय आयोग के प्रेसीडेंट के साथ संयुक्त प्रेस वक्तव्य के दौरान प्रधान मंत्री का प्रेस वक्तव्य",
       "description": "",
       "source": "PIB",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350221",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350659",
       "published": ""
     },
     {
-      "title": "व्यावसायिक शिक्षा एवं प्रशिक्षण में सहयोग को सुदृढ़ करने के लिए एनसीवीईटी और कॉलेजेज एंड इंस्टीट्यूट्स कनाडा (सीआईसीएएन) ने आशय पत्र पर हस्ताक्षर किए",
+      "title": "प्रधानमंत्री की बेल्जियम साम्राज्य के प्रधानमंत्री के साथ बैठक",
       "description": "",
       "source": "PIB",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350252",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350737",
       "published": ""
     },
     {
-      "title": "विजय दिवस: राष्ट्र ने वर्ष 1971 के युद्ध में भारत की विजय के वीर सपूतों को श्रद्धांजलि दी",
+      "title": "केंद्रीय स्वास्थ्य मंत्री श्री जगत प्रकाश नड्डा ने इंस्टीट्यूट ऑफ मेंटल हेल्थ, किलपॉक, चेन्नई के दौरे के दौरान 'नशा मुक्त भारत' के लिए सरकार की प्रतिबद्धता को दोहराया",
       "description": "",
       "source": "PIB",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350250",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350735",
       "published": ""
     },
     {
-      "title": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय–एसटीपीआई के देहरादून स्थित इग्‍नाइट केंद्र में इंडस्ट्री 4.0 स्टार्टअप्स को मिलेंगी आधुनिक विकास सुविधाएं और तकनीकी प्रयोगशालाएं",
+      "title": "केंद्रीय पर्यावरण मंत्री ने भारत द्वारा 50 करोड़ लोगों को गरीबी से बाहर निकालने की उपलब्धि में अधिकारियों व हितधारकों के योगदान की सराहना की",
       "description": "",
       "source": "PIB",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350294",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350740",
       "published": ""
     },
     {
-      "title": "वीबी–जी राम जी अधिनियम 125 दिन के वेतन-आधारित रोजगार की गारंटी के साथ",
+      "title": "वरिष्ठ नागरिकों के समग्र कल्याण को बढ़ावा देने के लिए सामाजिक न्याय और अधिकारिता मंत्रालय संत निरंकारी मिशन और पतंजलि योगपीठ के साथ समझौता ज्ञापनों पर हस्ताक्षर करेगा",
       "description": "",
       "source": "PIB",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350392",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350616",
       "published": ""
     },
     {
-      "title": "प्रधानमंत्री ने विजय दिवस पर 1971 युद्ध के वीर सैनिकों को श्रद्धांजलि अर्पित की",
+      "title": "औषध विभाग ने चिकित्सा उपकरण क्षेत्र के लिए पीएलआई 2.0 के संबंध में उद्योग जागरूकता सत्र का आयोजन किया",
       "description": "",
       "source": "PIB",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350262",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350630",
       "published": ""
     },
     {
-      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी ने मियामी में जी-20 नेताओं के शिखर सम्मेलन के दूसरे दिन पूर्ण सत्रों में भाग लिया",
+      "title": "प्रधानमंत्री ने श्री ए.एम. नाइक जी के निधन पर शोक व्यक्त किया",
       "description": "",
       "source": "PIB",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350148",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350639",
       "published": ""
     },
     {
-      "title": "G20 समिट के दौरान प्रधानमंत्री की टिप्पणी: Session 2 “Energy Abundance\"",
+      "title": "भारत के प्रधानमंत्री की बेल्जियम यात्रा पर भारत-बेल्जियम संयुक्त बयान",
       "description": "",
       "source": "PIB",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350135",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350748",
       "published": ""
     },
     {
-      "title": "वायु गुणवत्ता प्रबंधन आयोग (सीएक्यूएम) ने वायु प्रदूषण को कम करने के लिए फरीदाबाद, पलवल और नूंह के नगर निगमों और शहरी स्थानीय निकायों (यूएलबी) को और अधिक जवाबदेही के साथ काम करने को कहा है",
+      "title": "प्रधानमंत्री कार्यालय (पीएमओ) में उच्चस्तरीय बैठक में ईसी की चिनाकुरी नंबर 3 खदान में बचाव एवं राहत कार्यों की समीक्षा की गई",
       "description": "",
       "source": "PIB",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350142",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350732",
       "published": ""
     },
     {
-      "title": "संयुक्त वक्तव्य : नेताओं के स्तर पर एसीआईटीआई त्रिपक्षीय बैठक",
+      "title": "केंद्रीय जल शक्ति मंत्री श्री सी.आर. पाटिल ने नई दिल्ली में NWDA सोसाइटी की 40वीं वार्षिक आम बैठक और नदियों को आपस में जोड़ने (इंटरलिंकिंग) के लिए बनी विशेष समिति (SCILR) की 26वीं बैठक की अध्यक्षता की",
       "description": "",
       "source": "PIB",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350140",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350733",
       "published": ""
     },
     {
-      "title": "भारत ने मियामी में पहली एसीआईटीआई लीडर्स समिट की मेजबानी की",
+      "title": "लगभग 50 करोड़ नागरिकों के गरीबी से बाहर आने की ऐतिहासिक उपलब्धि का जश्न मनाने के लिए सामाजिक न्याय और अधिकारिता मंत्रालय आयोजित करेगा एक दिवसीय कार्यक्रम",
       "description": "",
       "source": "PIB",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350141",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350734",
       "published": ""
     }
   ],
-  "ai_content": null,
+  "ai_content": {
+    "summary": [
+      "Prime Minister Narendra Modi visited Brussels (European Union) and Belgium, participating in the India-EU Leaders' Meeting, India-EU Business Roundtable, and meetings with the President of the European Parliament, European Council, European Commission, and the Prime Minister of Belgium.",
+      "CSIR-CRRI received the National Project Excellence Award 2026 for ECOFIX, an initiative converting steel industry waste into road repair solutions across the country.",
+      "Ministries celebrated India's historic achievement of lifting approximately 50 crore citizens out of poverty, including events by the Ministry of Development of North Eastern Region, Ministry of Food Processing Industries, Ministry of Environment, and Ministry of Social Justice and Empowerment.",
+      "The Ministry of Social Justice and Empowerment signed MoUs with Sant Nirankari Mission and Patanjali Yogpeeth to promote the overall welfare of senior citizens.",
+      "Union Health Minister J.P. Nadda reiterated the government's commitment to a 'Nasha Mukt Bharat' (Drug-Free India) during his visit to the Institute of Mental Health in Kilpauk, Chennai.",
+      "The Department of Pharmaceuticals organized an industry awareness session regarding PLI 2.0 for the medical devices sector.",
+      "A high-level meeting at the Prime Minister's Office reviewed rescue and relief operations at ECL's Chinakuri No. 3 mine, following an accident in Asansol, West Bengal."
+    ],
+    "questions": [
+      {
+        "question": "Which organization received the National Project Excellence Award 2026 for ECOFIX, an initiative to turn steel industry waste into road repair solutions?",
+        "options": [
+          "CSIR-CRRI",
+          "ISRO",
+          "DRDO",
+          "NITI Aayog"
+        ],
+        "answer": "CSIR-CRRI",
+        "explanation": "CSIR-CRRI received the National Project Excellence Award 2026 for ECOFIX, which turns steel industry waste into nationwide road repair solutions.",
+        "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350741"
+      },
+      {
+        "question": "Prime Minister Narendra Modi attended the India-EU Business Roundtable in Brussels along with the President of which European body?",
+        "options": [
+          "European Commission",
+          "European Parliament",
+          "European Court of Justice",
+          "European Central Bank"
+        ],
+        "answer": "European Commission",
+        "explanation": "Prime Minister Narendra Modi and European Commission President Ursula von der Leyen attended the India-EU Business Roundtable in Brussels.",
+        "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350742"
+      },
+      {
+        "question": "Approximately how many citizens were highlighted as being lifted out of poverty in India's historic achievement celebrated by various ministries?",
+        "options": [
+          "20 crore",
+          "30 crore",
+          "50 crore",
+          "100 crore"
+        ],
+        "answer": "50 crore",
+        "explanation": "Multiple ministries celebrated India's historic achievement of lifting approximately 50 crore citizens out of poverty.",
+        "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350744"
+      },
+      {
+        "question": "Which Ministry is set to sign MoUs with Sant Nirankari Mission and Patanjali Yogpeeth to promote the overall welfare of senior citizens?",
+        "options": [
+          "Ministry of Health and Family Welfare",
+          "Ministry of Social Justice and Empowerment",
+          "Ministry of Home Affairs",
+          "Ministry of Rural Development"
+        ],
+        "answer": "Ministry of Social Justice and Empowerment",
+        "explanation": "The Ministry of Social Justice and Empowerment signed/will sign MoUs with Sant Nirankari Mission and Patanjali Yogpeeth for senior citizens' welfare.",
+        "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350616"
+      },
+      {
+        "question": "Union Health Minister J.P. Nadda reiterated the government's commitment to 'Nasha Mukt Bharat' during a visit to which institution?",
+        "options": [
+          "All India Institute of Medical Sciences (AIIMS), New Delhi",
+          "Institute of Mental Health, Kilpauk, Chennai",
+          "National Institute of Mental Health and Neurosciences (NIMHANS), Bengaluru",
+          "Safdarjung Hospital, New Delhi"
+        ],
+        "answer": "Institute of Mental Health, Kilpauk, Chennai",
+        "explanation": "Union Health Minister J.P. Nadda reiterated the commitment to 'Nasha Mukt Bharat' during his visit to the Institute of Mental Health, Kilpauk, Chennai.",
+        "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350735"
+      },
+      {
+        "question": "Which department organized an industry awareness session regarding PLI 2.0 for the medical devices sector?",
+        "options": [
+          "Department of Pharmaceuticals",
+          "Department of Biotechnology",
+          "Department of Commerce",
+          "Department of Expenditure"
+        ],
+        "answer": "Department of Pharmaceuticals",
+        "explanation": "The Department of Pharmaceuticals organized an industry awareness session regarding PLI 2.0 for the medical device sector.",
+        "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350630"
+      },
+      {
+        "question": "Rescue and relief operations were reviewed at a high-level PMO meeting for an accident at which mine in Asansol, West Bengal?",
+        "options": [
+          "Chinakuri No. 3 mine",
+          "Raniganj underground mine",
+          "Jharia coal mine",
+          "Girmint colliery"
+        ],
+        "answer": "Chinakuri No. 3 mine",
+        "explanation": "A high-level meeting at the Prime Minister's Office reviewed rescue and relief works at ECL's Chinakuri No. 3 mine following an accident in Asansol.",
+        "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350732"
+      },
+      {
+        "question": "Who chaired the 40th Annual General Meeting of the NWDA Society and the 26th meeting of SCILR for river interlinking in New Delhi?",
+        "options": [
+          "Shri C.R. Patil",
+          "Shri Narendra Modi",
+          "Shri J.P. Nadda",
+          "Shri Amit Shah"
+        ],
+        "answer": "Shri C.R. Patil",
+        "explanation": "Union Jal Shakti Minister Shri C.R. Patil chaired the NWDA Society's 40th AGM and SCILR's 26th meeting in New Delhi.",
+        "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350733"
+      }
+    ]
+  },
   "review_status": "needs_review"
 }
