@@ -4513,6 +4513,193 @@
       ],
       "ai_content": null,
       "review_status": "needs_review"
+    },
+    {
+      "website": "Railway Exam Hub",
+      "date": "2026-12-23",
+      "updated": "2026-12-23T11:55:34.420544+05:30",
+      "source": "PIB",
+      "articles": [
+        {
+          "title": "खेलो इंडिया यूथ गेम्स 2026 के समापन समारोह में राष्ट्रपति द्रौपदी मुर्मु ने कहा कि बेटी की जीत परिवार और समाज का नजरिया बदल देती है",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353587",
+          "published": ""
+        },
+        {
+          "title": "कोयला कंपनियों के लिए सुरक्षा सर्वोपरि है; फंड की उपलब्धता कोई बाधा नहीं है",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353593",
+          "published": ""
+        },
+        {
+          "title": "भारत की राष्ट्रपति खेलो इंडिया यूथ गेम्स के समापन समारोह में शामिल हुईं",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353455",
+          "published": ""
+        },
+        {
+          "title": "पीएलआई-एमडी 2.0 के तहत निवेश के अवसरों और क्रियान्वयन की रूपरेखा पर कोच्चि फोरम का जोर",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353589",
+          "published": ""
+        },
+        {
+          "title": "पीएलआई-एमडी 2.0 के अंतर्गत भारत की चिकित्सा उपकरण विनिर्माण क्षमता की संभावनाओं पर चर्चा के लिए सात शहरों में सीईओ गोलमेज सम्मेलन",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353592",
+          "published": ""
+        },
+        {
+          "title": "सेल के स्कूलों को बंद किया जाना",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353430",
+          "published": ""
+        },
+        {
+          "title": "इस्पात उद्योगों को प्रोत्साहित करने की योजना",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353427",
+          "published": ""
+        },
+        {
+          "title": "भिलाई इस्पात संयंत्र से भूमि हस्तांतरण",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353424",
+          "published": ""
+        },
+        {
+          "title": "एमओएसजेई, श्रेष्ठ योजना के माध्यम से अनुसूचित जाति के छात्रों के शैक्षिक सशक्तिकरण को मजबूत कर रहा है",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353534",
+          "published": ""
+        },
+        {
+          "title": "संस्कृति सचिव श्री विवेक अग्रवाल ने नई दिल्ली स्थित एनजीएमए में ‘वैन गॉग एंड डच मास्टर्स: विजन्स ऑफ क्लाउड्स एंड ट्रीज’ नामक प्रदर्शनी का उद्घाटन किया",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353525",
+          "published": ""
+        },
+        {
+          "title": "प्रधानमंत्री ने वाराणसी में नारी सम्मान कार्यक्रम में भाग लिया; सीएम कमल योजना का शुभारंभ किया",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353466",
+          "published": ""
+        },
+        {
+          "title": "एमओएसजेई ने पोस्ट-मैट्रिक छात्रवृत्ति योजना के माध्यम से अनुसूचित जाति के विद्यार्थियों के शैक्षिक सशक्तिकरण को बढ़ावा दिया",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353591",
+          "published": ""
+        },
+        {
+          "title": "केंद्रीय कृषि मंत्री श्री शिवराज सिंह चौहान ने दिल्ली में की भारतीय कृषि अनुसंधान परिषद की मासिक समीक्षा",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353340",
+          "published": ""
+        },
+        {
+          "title": "राष्ट्रीय खेल बोर्ड ने ‘राष्ट्रीय खेल निकायों की मान्यता एवं नवीनीकरण तथा उनकी संबद्ध इकाइयों के पंजीकरण विनियम, 2026 के मसौदे’ पर आम जनता से सुझाव आमंत्रित किए",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353461",
+          "published": ""
+        },
+        {
+          "title": "पंजाब में सब्सिडी वाले यूरिया के अन्यत्र उपयोग के खिलाफ सख्त कार्रवाई: श्रीमती अनुप्रिया पटेल",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353588",
+          "published": ""
+        },
+        {
+          "title": "पीएम- प्रणाम से रासायनिक उर्वरकों के उपयोग में उल्लेखनीय कमी आई है: श्री जगत प्रकाश नड्डा",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353590",
+          "published": ""
+        },
+        {
+          "title": "रबी 2026–27 के दौरान उत्तर प्रदेश सहित पूरे देश में उर्वरकों की पर्याप्त उपलब्धता है",
+          "description": "",
+          "source": "PIB",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353533",
+          "published": ""
+        }
+      ],
+      "ai_content": {
+        "summary": [
+          "President Droupadi Murmu attended the closing ceremony of the Khelo India Youth Games 2026, stating that a daughter's victory changes the perspective of families and society.",
+          "Discussions were held at the Kochi Forum and through CEO roundtable conferences across seven cities regarding investment opportunities and implementation frameworks under PLI-MD 2.0 for medical device manufacturing.",
+          "Culture Secretary Vivek Agarwal inaugurated the exhibition titled 'Van Gogh and Dutch Masters: Visions of Clouds and Trees' at the NGMA in New Delhi.",
+          "The Prime Minister participated in the Women's Honor program in Varanasi and launched the CM Kamal scheme.",
+          "Union Agriculture Minister Shivraj Singh Chauhan conducted a monthly review of the Indian Council of Agricultural Research in Delhi."
+        ],
+        "questions": [
+          {
+            "question": "At the closing ceremony of which event did President Droupadi Murmu state that a daughter's victory changes the perspective of family and society?",
+            "options": [
+              "Khelo India Youth Games 2026",
+              "National Games 2026",
+              "Khelo India University Games",
+              "National Youth Festival"
+            ],
+            "answer": "Khelo India Youth Games 2026",
+            "explanation": "President Droupadi Murmu attended the closing ceremony of Khelo India Youth Games 2026 and highlighted that a daughter's victory changes societal perspectives.",
+            "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353587"
+          },
+          {
+            "question": "Who inaugurated the exhibition titled ‘Van Gogh and Dutch Masters: Visions of Clouds and Trees’ at NGMA, New Delhi?",
+            "options": [
+              "Culture Secretary Shri Vivek Agarwal",
+              "Prime Minister",
+              "President Droupadi Murmu",
+              "Union Agriculture Minister"
+            ],
+            "answer": "Culture Secretary Shri Vivek Agarwal",
+            "explanation": "Culture Secretary Shri Vivek Agarwal inaugurated the exhibition ‘Van Gogh and Dutch Masters: Visions of Clouds and Trees’ at NGMA in New Delhi.",
+            "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353525"
+          },
+          {
+            "question": "In which city did the Prime Minister participate in the Women's Honor program and launch the CM Kamal scheme?",
+            "options": [
+              "Varanasi",
+              "New Delhi",
+              "Kochi",
+              "Chandigarh"
+            ],
+            "answer": "Varanasi",
+            "explanation": "The Prime Minister participated in the Women's Honor program and launched the CM Kamal scheme in Varanasi.",
+            "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353466"
+          },
+          {
+            "question": "Who conducted the monthly review of the Indian Council of Agricultural Research (ICAR) in Delhi?",
+            "options": [
+              "Union Agriculture Minister Shri Shivraj Singh Chauhan",
+              "Shri Jagat Prakash Nadda",
+              "Smt. Anupriya Patel",
+              "Shri Vivek Agarwal"
+            ],
+            "answer": "Union Agriculture Minister Shri Shivraj Singh Chauhan",
+            "explanation": "Union Agriculture Minister Shri Shivraj Singh Chauhan reviewed the Indian Council of Agricultural Research in Delhi on a monthly basis.",
+            "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353340"
+          }
+        ]
+      },
+      "review_status": "needs_review"
     }
   ]
 }
